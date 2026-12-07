@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.6](https://github.com/vergissberlin/railwayapp-fastapi/compare/v0.1.5...v0.1.6) (2026-12-07)
+
+
+### Chores
+
+* **deps:** update dependency fastapi to v0.165.2 ([#27](https://github.com/vergissberlin/railwayapp-fastapi/issues/27)) ([672b115](https://github.com/vergissberlin/railwayapp-fastapi/commit/672b115c1a4439605b68d647c641197b7ee56642))
+
 ## [0.1.5](https://github.com/vergissberlin/railwayapp-fastapi/compare/v0.1.4...v0.1.5) (2026-11-30)
 
 

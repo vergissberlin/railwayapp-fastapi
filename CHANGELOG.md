@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.1.7](https://github.com/vergissberlin/railwayapp-fastapi/compare/v0.1.6...v0.1.7) (2026-12-14)
+
+
+### Chores
+
+* **deps:** update dependency fastapi to v0.168.0 ([#30](https://github.com/vergissberlin/railwayapp-fastapi/issues/30)) ([983768e](https://github.com/vergissberlin/railwayapp-fastapi/commit/983768ecac9105bc21fbc0f9a42e28cbf5d51f94))
+* **deps:** update dependency uvicorn to v0.56.0 ([#29](https://github.com/vergissberlin/railwayapp-fastapi/issues/29)) ([74e9e9d](https://github.com/vergissberlin/railwayapp-fastapi/commit/74e9e9d89ce2be004eaf7e550dde8317aaf30516))
+
 ## [0.1.6](https://github.com/vergissberlin/railwayapp-fastapi/compare/v0.1.5...v0.1.6) (2026-12-07)
 
 
